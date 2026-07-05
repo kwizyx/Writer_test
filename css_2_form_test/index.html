@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A test for a writer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<form action="#" method="post" enctype="multipart/form-data">
+    <div>
+        <p class="name">Your Name</p>
+        <input type="text" name="username" tabindex="1" placeholder="Input name">
+   </div>
+   <br>
+    <div>
+        <p class="surname">Your surname</p>
+        <input type="text" name="usersurname" tabindex="2" placeholder="Input surname">
+    </div>
+    <br>
+    <div>
+        <p class="patronymic">Your patronymic</p>
+        <input type="text" name="userpatronymic" tabindex="3" placeholder="Input patronymic">
+    </div>
+    <br>
+    <div>
+        <ol class="questions"> Questions:
+            <li>How many books have you written?</li>
+            <input type="radio" name="num_of_books" tabindex="4">10-25
+            <input type="radio" name="num_of_books" tabindex="4">25-50
+            <input type="radio" name="num_of_books" tabindex="4">50-100
+            <input type="radio" name="num_of_books" tabindex="4">100+
+
+            <li>How much money have you earned from them?</li>
+            <input type="text" name="earning" tabindex="5" placeholder="Input amount of money">
+
+            <li>How do you start working on a book with?</li>
+            <input type="checkbox" name="idea" tabindex="6">An idea
+            <input type="checkbox" name="plan" tabindex="7">A detailed plan
+            <input type="checkbox" name="character" tabindex="8">Character
+
+            <li>Which of your books are you most proud of and why?</li>
+            <textarea name="proud" tabindex="9"></textarea>
+            <p id="cover">You can also send the cover of it</p>
+            <input type="file" name="cover" tabindex="10">
+        </ol>
+    </div>
+
+    <div>
+        <br>
+        <p class="review">Thank you for paying attention for this!</p>
+        <p class="review">I'm waiting to hearing from you!</p>
+        <input class="review" type="text" name="review" tabindex="11" placeholder="Input the review">
+    </div>
+    <button type="submit" tabindex="12">Send</button>
+    <button type="reset" tabindex="13">Reset</button>
+</form>
+</body>
+</html>
